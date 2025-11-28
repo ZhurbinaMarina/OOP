@@ -1,0 +1,9 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/CreateUnitTestDialog/TestProjectMapping/=9EB28AF8_002DF801_002D412A_002DBE1A_002D6150A8B0848A/@EntryIndexedValue">521023A1-0C59-4500-8C64-F3E5F9E90856</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/CreateUnitTestDialog/TestTemplateMapping/=xUnit/@EntryIndexedValue">33ff99d8-b1ad-4ed5-a4fd-376b97c2c841</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=456909ea_002D157b_002D4b56_002Db44f_002Dc7ed2840be8c/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="UserTest" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;xUnit::521023A1-0C59-4500-8C64-F3E5F9E90856::net9.0::Lab1.Tests.Courses.CourseServiceTest.AddCourse_ValidData_AddSuccessfully&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::521023A1-0C59-4500-8C64-F3E5F9E90856::net9.0::Lab1.Tests.People.UserTest&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
